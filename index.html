@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crack the Vault</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Orbitron:regular,500,600,700,800,900"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <h1>CRACK THE CODE!</h1>
+    <h2 id="timer">
+      TIME: <br />
+      00.00
+    </h2>
+
+    <div id="message-div">
+      <h2 id="message1">
+        How to Play: <br />
+        Crack the Vault!
+      </h2>
+
+      <hr />
+
+      <h2 id="message2">
+        Your mission is to crack the secret 4-digit vault code before you run
+        out of attempts! <br />
+        If you FAIL, it will explode!
+      </h2>
+
+      <br />
+
+      <video id="outcome-vid" src="Assets/Videos/Gameplay.mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <br />
+
+      <div id="message-boxes">
+        <div style="border: 1px solid green" class="message-box">
+          <div>
+            <h2>
+              🟢 <br />
+              Correct
+            </h2>
+          </div>
+          <hr />
+          <div>
+            <h3 id="message-corrects">
+              The digit is correct and in the right position.
+            </h3>
+          </div>
+        </div>
+
+        <div style="border: 1px solid orange" class="message-box">
+          <div>
+            <h2>
+              🟠 <br />
+              Misplaced
+            </h2>
+          </div>
+          <hr />
+          <div>
+            <h3 id="message-misplaced">
+              The digit is not in the right position.
+            </h3>
+          </div>
+        </div>
+
+        <div style="border: 1px solid red" class="message-box">
+          <div>
+            <h2>
+              🔴 <br />
+              Incorrect
+            </h2>
+          </div>
+          <hr />
+          <div>
+            <h3 id="message-incorrects">
+              The digit is not part of the secret code.
+            </h3>
+          </div>
+        </div>
+      </div>
+      <br />
+
+      <h3 id="message3">
+        Find the exact code before your attempts run out. Use logic, analyze the
+        hints, and make every attempt count!
+      </h3>
+
+      <hr />
+
+      <button id="restart-but">PLAY</button>
+    </div>
+
+    <div id="intro-div">
+      <video src="Assets/Videos/Intro.mp4" id="intro-vid">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <div id="vault-div">
+      <div id="keypad-box">
+        <div id="digit-div">
+          <div class="digit-box" id="digitH2-box1">
+            <h2><span class="custom-underline" id="digit1">-</span></h2>
+          </div>
+          <div class="digit-box" id="digitH2-box2">
+            <h2><span class="custom-underline" id="digit2">-</span></h2>
+          </div>
+          <div class="digit-box" id="digitH2-box3">
+            <h2><span class="custom-underline" id="digit3">-</span></h2>
+          </div>
+          <div class="digit-box" id="digitH2-box4">
+            <h2><span class="custom-underline" id="digit4">-</span></h2>
+          </div>
+        </div>
+
+        <div id="numbers-div">
+          <div>
+            <button class="numbers-button" value="1">1</button>
+            <button class="numbers-button" value="2">2</button>
+            <button class="numbers-button" value="3">3</button>
+          </div>
+
+          <div>
+            <button class="numbers-button" value="4">4</button>
+            <button class="numbers-button" value="5">5</button>
+            <button class="numbers-button" value="6">6</button>
+          </div>
+
+          <div>
+            <button class="numbers-button" value="7">7</button>
+            <button class="numbers-button" value="8">8</button>
+            <button class="numbers-button" value="9">9</button>
+          </div>
+
+          <div>
+            <button class="numbers-button" value="*">*</button>
+            <button class="numbers-button" value="0">0</button>
+            <button class="numbers-button" value="DEL">DEL</button>
+          </div>
+        </div>
+
+        <div><button id="enter-but">ENTER</button></div>
+
+        <div id="hints-div">
+          <div id="correct-box"><h4 id="correct-h4">Correct: 0</h4></div>
+          <div id="misplaced-box"><h4 id="misplaced-h4">Misplaced: 0</h4></div>
+          <div id="incorrect-box"><h4 id="incorrect-h4">Incorrect: 0</h4></div>
+        </div>
+
+        <div id="attempts-div">
+          <h3 id="attempts-h3">Attempts: 6</h3>
+        </div>
+      </div>
+
+      <h2>PREVIOUS CODES:</h2>
+
+      <br />
+
+      <div id="codes-box">
+        <div>
+          <div><h3 id="code1">1.) ____</h3></div>
+          <div><h3 id="code2">2.) ____</h3></div>
+        </div>
+
+        <div>
+          <div><h3 id="code3">3.) ____</h3></div>
+          <div><h3 id="code4">4.) ____</h3></div>
+        </div>
+
+        <div>
+          <div><h3 id="code5">5.) ____</h3></div>
+          <div><h3 id="code6">6.) ____</h3></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
